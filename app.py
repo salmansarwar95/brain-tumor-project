@@ -164,10 +164,12 @@ st.sidebar.markdown("""
 st.sidebar.markdown("---")
 st.sidebar.subheader("👨‍💻 Team (APEX NEURAL)")
 st.sidebar.markdown("""
-* Salman Sarwar (Leader)
+* Salman Sarwar
 * Muhammad Maaz Asim
 * Muhammad Nadeem
 * Muhammad Zohaib Malik
+* Adeeba Noreen
+* Ume Rubab
 """)
 
 # --- Enhanced Header ---
